@@ -8,20 +8,24 @@ The complete, non-truncated Git tree under `workflows/` contains 2,061 JSON file
 
 | Group | JSON files |
 |---|---:|
-| Finance & Treasury | 10 |
-| Sales & CRM | 24 |
-| Marketing & Content | 59 |
-| Commerce & Fulfillment | 17 |
+| Finance & Treasury | 14 |
+| Sales & CRM | 41 |
+| Marketing & Content | 92 |
+| Commerce & Fulfillment | 19 |
 | ERP & Supply Chain | 2 |
-| People, Time & Projects | 47 |
-| Customer Support & Service | 9 |
-| Communications & Collaboration | 202 |
-| Documents & Knowledge | 58 |
-| Data Engineering & Analytics | 94 |
-| AI, Agents & Intelligence | 21 |
-| IT, DevOps & Security | 71 |
-| Integration & Workflow Utilities | 1442 |
-| Unclassified / Needs Review | 5 |
+| People, Time & Projects | 82 |
+| Customer Support & Service | 17 |
+| Communications & Collaboration | 312 |
+| Documents & Knowledge | 146 |
+| Data Engineering & Analytics | 179 |
+| AI, Agents & Intelligence | 31 |
+| IT, DevOps & Security | 98 |
+| General Automation & Utilities | 71 |
+| API, Events & External Integration | 196 |
+| Transformation & Processing Utilities | 358 |
+| Scheduling & Workflow Control | 381 |
+| Forms, Surveys & Data Capture | 18 |
+| Unclassified / Needs Review | 4 |
 
 ## Browse
 
@@ -29,7 +33,7 @@ Download and open `index.html` in a local browser (embedded catalog, no server r
 
 ## Grouping logic
 
-Single unambiguous keyword rule in a filename overrides folder default; multiple hints use folder fallback with all hints retained; unknown folder maps to review. Group labels are provisional discovery aids, not validated business functionality. Every path has one primary group; secondary hints may overlap. Integration folders reflect storage locations, not complete integration inventories. Trigger labels are filename hints only. Exact blob identity is tracked; no semantic deduplication. No workflow content was inspected for this release.
+Single unambiguous filename keyword takes precedence. Generic technical folders may be reassigned when filename integration tokens or keyword hints identify exactly one business group. Ambiguous hints retain folder fallback, with secondary hints recorded. Generic workflows are subdivided into API/events, transformation, scheduling/control, forms, and general utilities. Unknown folders map to review. Every path has one primary group; secondary hints may overlap. Integration folders and trigger labels are metadata hints only. Exact blob identity is tracked; no semantic deduplication. No workflow content was inspected for this release.
 
 ## Rebuild
 
